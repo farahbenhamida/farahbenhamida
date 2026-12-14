@@ -41,9 +41,7 @@
     <!-- prompt line -->
     <text x="50" y="104" font-size="22" font-weight="700" fill="#D8514A">$</text>
     <g clip-path="url(#typed)">
-      <text x="80" y="104" font-size="22" font-weight="700" textLength="608" lengthAdjust="spacing"><tspan fill="#F5F3FF">farah@github:~$</tspan><tspan fill="#B9B0EA"> .
-/learn
- --data --cybersecurity</tspan></text>
+      <text x="80" y="104" font-size="22" font-weight="700" textLength="608" lengthAdjust="spacing"><tspan fill="#F5F3FF">farah@github:~$</tspan><tspan fill="#B9B0EA"> ./learn --data --cybersecurity</tspan></text>
     </g>
     <rect class="cursor" x="694" y="84" width="13" height="26" fill="#B9B0EA"/>
 
@@ -55,4 +53,4 @@
   </g>
 
   <rect x="1" y="1" width="1048" height="268" rx="14" fill="none" stroke="#3b3470" stroke-width="1.5"/>
-</svg>  
+</svg>
