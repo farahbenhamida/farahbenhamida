@@ -1,12 +1,12 @@
 <div align="center">
 
-[![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=B9B0EA&background=16141F&center=false&vCenter=true&repeat=true&width=720&height=110&lines=farah%40github%3A~%24+whoami;%23+Farah+Ben+Hamida;%23+Computer+Science+Engineering+Student;%23+Data+Analysis+%7C+Cybersecurity+%7C+BI)](https://github.com/farahbenhamida)
+<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" width="100%" />
 
 <br>
 
 # Hey, I'm Farah :3 👋
 
-**Computer Science Engineering Student · Data Analysis & BI · Cybersecurity · Lifelong Learner**
+**Computer Science Engineer · Data Analysis & BI · Cybersecurity · Lifelong Learner**
 
 [![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=D8514A&center=true&vCenter=true&width=560&lines=Always+learning%2C+always+curious;Turning+messy+data+into+decisions;Breaking+things+in+my+lab+so+I+can+defend+them)](https://github.com/farahbenhamida)
 
