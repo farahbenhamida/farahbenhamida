@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="header.svg" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" width="100%" />
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=200&section=header&text=Farah%20Ben%20Hamida&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Analysis%20%C2%B7%20Business%20Intelligence%20%C2%B7%20Cybersecurity&descSize=17&descAlignY=60" width="100%" alt="Farah Ben Hamida, Data Analysis, Business Intelligence and Cybersecurity" />
 
 # Hey, I'm Farah :3
 
@@ -144,8 +142,9 @@ A website for a book club, made to practice front-end basics and page structure.
 
 <h3 align="center">Data & BI</h3>
 <p align="center">
-  <img src="assets/powerbi.svg" width="60" height="60" alt="Power BI" />&nbsp;
-  <img src="assets/sql-developer.svg" width="60" height="60" alt="Oracle SQL Developer" />
+  <img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/microsoft-power-bi.svg" height="48" alt="Power BI" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" height="48" alt="Oracle SQL Developer" />
 </p>
 
 <h3 align="center">Cybersecurity & Networking</h3>
@@ -174,7 +173,7 @@ A website for a book club, made to practice front-end basics and page structure.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake-dark.svg?v=2" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
   </picture>
 </p>
 
@@ -187,9 +186,9 @@ A website for a book club, made to practice front-end basics and page structure.
 </p>
 
 <p align="center">
-  <a href="mailto:farahbenhamida16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-B8322F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/farah-ben-hamida-1a46aa19a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-8E84D6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.facebook.com/farah.benhamida.334"><img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-5B4FA0?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=farahbenhamida16@gmail.com&su=Hello%20Farah"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-B8322F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Farah" /></a>
+  <a href="https://www.linkedin.com/in/farah-ben-hamida-1a46aa19a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-8E84D6?style=for-the-badge&logo=linkedin&logoColor=white" alt="Farah on LinkedIn" /></a>
+  <a href="https://www.facebook.com/farah.benhamida.334"><img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-5B4FA0?style=for-the-badge&logo=facebook&logoColor=white" alt="Farah on Facebook" /></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=110&section=footer" width="100%" alt="" />
