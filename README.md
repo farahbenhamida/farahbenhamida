@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" width="100%" />
+<img src="header.svg" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" width="100%" />
 
 <br>
 
@@ -138,8 +138,8 @@ A website for a book club, built to practice front-end development and page stru
 
 <h3 align="center">📊 Data & BI</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/icons/powerbi.svg" width="48" height="48" alt="Power BI" />&nbsp;
-  <img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/icons/oracle-sql-developer.svg" width="48" height="48" alt="Oracle SQL Developer" />
+  <img src="powerbi.svg" width="60" height="60" alt="Power BI" />&nbsp;&nbsp;
+  <img src="oracle-sql-developer.svg" width="60" height="60" alt="Oracle SQL Developer" />
 </p>
 
 <h3 align="center">🔐 Cybersecurity & Networking</h3>
