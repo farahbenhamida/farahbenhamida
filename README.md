@@ -138,8 +138,8 @@ A website for a book club, built to practice front-end development and page stru
 
 <h3 align="center">📊 Data & BI</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/icons/powerbi.svg" width="48" height="48" alt="Power BI" />&nbsp;
+  <img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/icons/oracle-sql-developer.svg" width="48" height="48" alt="Oracle SQL Developer" />
 </p>
 
 <h3 align="center">🔐 Cybersecurity & Networking</h3>
@@ -166,9 +166,9 @@ A website for a book club, built to practice front-end development and page stru
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
   </picture>
 </p>
 
