@@ -15,11 +15,18 @@
 ![Followers](https://img.shields.io/github/followers/farahbenhamida?label=FOLLOWERS&style=for-the-badge&color=8E84D6&labelColor=16141F)
 ![Profile Views](https://komarev.com/ghpvc/?username=farahbenhamida&label=PROFILE+VIEWS&style=for-the-badge&color=B8322F&labelColor=16141F)
 
+<br>
+
+<a href="#about-me">About</a> &nbsp;·&nbsp;
+<a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Stack</a> &nbsp;·&nbsp;
+<a href="#lets-connect">Contact</a>
+
 </div>
 
 ---
 
-<h2 align="center">About Me</h2>
+<h2 align="center" id="about-me">About Me</h2>
 
 I'm **Farah Ben Hamida**, a Computer Science Engineering student at **TEK-UP University** 🇹🇳, focused on **data analysis, business intelligence and cybersecurity**. I like two things that look unrelated but feel like the same habit: making a messy dataset tell a clear story, and understanding how systems get attacked so they can be defended.
 
@@ -31,12 +38,11 @@ I'm **Farah Ben Hamida**, a Computer Science Engineering student at **TEK-UP Uni
 - 🎯 Looking for an **internship** in data analysis, BI or cybersecurity
 
 **Areas of Interest:**
-
-Data Analysis · Business Intelligence · ETL · Malware Analysis · Network Security · Dashboards · AI for Analytics
+`Data Analysis` · `Business Intelligence` · `ETL` · `Malware Analysis` · `Network Security` · `Dashboards` · `AI for Analytics`
 
 ---
 
-<h2 align="center">Featured Projects</h2>
+<h2 align="center" id="featured-projects">Featured Projects</h2>
 
 <div align="center">
 <sub>My code is private because most of it touches real company data. I'm happy to walk you through any project in an interview.</sub>
@@ -124,32 +130,32 @@ A website for a book club, built to practice front-end development and page stru
 
 ---
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center" id="tech-stack">Tech Stack</h2>
 
 <h3 align="center">💻 Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS" />
 </p>
 
 <h3 align="center">🌐 Web Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=bootstrap,nodejs,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=bootstrap,nodejs,react&theme=dark" alt="Bootstrap, Node.js, React" />
 </p>
 
 <h3 align="center">📊 Data & BI</h3>
 <p align="center">
-  <img src="powerbi.svg" width="60" height="60" alt="Power BI" />&nbsp;&nbsp;
-  <img src="oracle-sql-developer.svg" width="60" height="60" alt="Oracle SQL Developer" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL Developer" />
 </p>
 
 <h3 align="center">🔐 Cybersecurity & Networking</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,bash&theme=dark" alt="Kali Linux, Linux, Bash" />
 </p>
 
 <h3 align="center">🛠️ Tools & Platforms</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" alt="Git, GitHub, VS Code, Docker" />
 </p>
 
 ---
@@ -174,19 +180,19 @@ A website for a book club, built to practice front-end development and page stru
 
 ---
 
-<h2 align="center">Let's Connect</h2>
+<h2 align="center" id="lets-connect">Let's Connect</h2>
 
 <p align="center">
   If you have an internship in data analysis, BI or cybersecurity, I'd love to hear about it.
 </p>
 
 <p align="center">
-  <a href="mailto:farahbenhamida16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-B8322F?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/farah-ben-hamida-1a46aa19a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-8E84D6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/farah.benhamida.334"><img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-5B4FA0?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="mailto:farahbenhamida16@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-B8322F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/farah-ben-hamida-1a46aa19a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-8E84D6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/farah.benhamida.334"><img src="https://img.shields.io/badge/FACEBOOK-FOLLOW-5B4FA0?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=110&section=footer" width="100%" alt="" />
 
 <p align="center">
   <sub>© Farah Ben Hamida · Built with passion and curiosity.</sub>
