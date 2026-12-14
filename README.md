@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg?v=1" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
+<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg?v=2" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
 
 # Hey, I'm Farah :3
 
 **Computer Science Engineering student · Data Analysis & BI · Cybersecurity**
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=D8514A&center=true&vCenter=true&width=560&lines=Data+analysis+%7C+BI+%7C+Cybersecurity;Cleaning+messy+data+until+it+makes+sense;Breaking+things+in+my+lab+to+learn+how+to+defend+them)](https://github.com/farahbenhamida)
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=D8514A&center=true&vCenter=true&width=760&height=50&lines=Data+analysis+%7C+BI+%7C+Cybersecurity;Cleaning+messy+data+until+it+makes+sense;Breaking+things+in+my+lab+to+learn+how+to+defend+them)](https://github.com/farahbenhamida)
 
 <br>
 
@@ -171,9 +171,9 @@ A website for a book club, made to practice front-end basics and page structure.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=2" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=4" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/output/github-snake.svg?v=4" />
   </picture>
 </p>
 
