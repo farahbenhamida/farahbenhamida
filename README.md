@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=200&section=header&text=Farah%20Ben%20Hamida&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Analysis%20%C2%B7%20Business%20Intelligence%20%C2%B7%20Cybersecurity&descSize=17&descAlignY=60" width="100%" alt="Farah Ben Hamida, Data Analysis, Business Intelligence and Cybersecurity" />
+<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg?v=1" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
 
 # Hey, I'm Farah :3
 
