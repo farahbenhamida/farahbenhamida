@@ -13,16 +13,16 @@
       <rect x="1" y="1" width="1048" height="268" rx="14"/>
     </clipPath>
     <clipPath id="typed">
-      <rect class="reveal" x="80" y="74" height="44" width="0"/>
+      <rect class="reveal" x="80" y="74" width="396" height="44"/>
     </clipPath>
   </defs>
 
   <style>
     text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
     .name { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
-    .reveal { animation: type 2.6s steps(46) 0.4s forwards; }
-    @keyframes type { from { width: 0; } to { width: 612px; } }
-    .cursor { opacity: 0; animation: blink 1s step-end 3s infinite; }
+    .reveal { animation: type 2.4s steps(30) 0.4s both; }
+    @keyframes type { from { width: 0; } to { width: 396px; } }
+    .cursor { opacity: 0; animation: blink 1s step-end 2.8s infinite; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
   </style>
 
@@ -41,15 +41,15 @@
     <!-- prompt line -->
     <text x="50" y="104" font-size="22" font-weight="700" fill="#D8514A">$</text>
     <g clip-path="url(#typed)">
-      <text x="80" y="104" font-size="22" font-weight="700" textLength="608" lengthAdjust="spacing"><tspan fill="#F5F3FF">farah@github:~$</tspan><tspan fill="#B9B0EA"> ./learn --data --cybersecurity</tspan></text>
+      <text x="80" y="104" font-size="22" font-weight="700" fill="#B9B0EA" textLength="396" lengthAdjust="spacing">./learn --data --cybersecurity</text>
     </g>
-    <rect class="cursor" x="694" y="84" width="13" height="26" fill="#B9B0EA"/>
+    <rect class="cursor" x="484" y="84" width="13" height="26" fill="#B9B0EA"/>
 
     <!-- name -->
     <text class="name" x="50" y="180" font-size="64" font-weight="800" fill="#F5F3FF" textLength="640" lengthAdjust="spacing">FARAH BEN HAMIDA</text>
 
     <!-- subtitle -->
-    <text x="50" y="226" font-size="19" fill="#8f89ad"># Computer Science Engineer | Learning Data Analysis, BI &amp; Cybersecurity</text>
+    <text x="50" y="226" font-size="19" fill="#8f89ad" textLength="820" lengthAdjust="spacing"># Computer Science Engineer | Learning Data Analysis, BI &amp; Cybersecurity</text>
   </g>
 
   <rect x="1" y="1" width="1048" height="268" rx="14" fill="none" stroke="#3b3470" stroke-width="1.5"/>
