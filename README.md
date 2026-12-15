@@ -8,7 +8,7 @@
 
 <br>
 
-![Followers](https://img.shields.io/github/followers/farahbenhamida?label=FOLLOWERS&style=for-the-badge&color=8E84D6&labelColor=16141F)
+![Followers](https://img.shields.io/github/followers/farahbenhamida?label=FOLLOWERS&style=for-the-badge&color=8E84D6&labelColor=16141F&v=2)
 ![Profile Views](https://komarev.com/ghpvc/?username=farahbenhamida&label=PROFILE+VIEWS&style=for-the-badge&color=B8322F&labelColor=16141F)
 
 <br>
