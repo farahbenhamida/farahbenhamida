@@ -106,8 +106,7 @@
     <text class="name rise" style="animation-delay:2.6s" x="50" y="176" font-size="64" font-weight="800" fill="url(#nameGrad)" textLength="640" lengthAdjust="spacing">FARAH BEN HAMIDA</text>
 
     <!-- subtitle -->
-    <text class="fade" style="animation-delay:3.1s" x="50" y="214" font-size="19" fill="#8f89ad" textLength="820" lengthAdjust="spacing"># Computer Science Engineer | Learning Data Analysis, BI &amp; Cybersecurity</text>
-
+  <text class="fade" style="animation-delay:3.1s" x="50" y="214" font-size="16" fill="#8f89ad" textLength="690" lengthAdjust="spacing"># Computer Science Engineer | Learning Data Analysis, BI &amp; Cybersecurity</text>
     <!-- chips -->
     <g class="fade" style="animation-delay:3.4s">
       <rect x="50" y="240" width="137" height="32" rx="16" fill="#8E84D6" fill-opacity="0.14" stroke="#8E84D6" stroke-opacity="0.7"/>
