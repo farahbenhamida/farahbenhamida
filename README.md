@@ -1,6 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header-v3.svg" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
-
+<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header-v4.svg" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
 # Hey, I'm Farah :3
 
 **Computer Science Engineering student · Data Analysis & BI · Cybersecurity**
