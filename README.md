@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header.svg?v=3" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
+<img src="https://raw.githubusercontent.com/farahbenhamida/farahbenhamida/main/header-v3.svg" width="100%" alt="Farah Ben Hamida, Computer Science Engineer learning Data Analysis, BI and Cybersecurity" />
 
 # Hey, I'm Farah :3
 
