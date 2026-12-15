@@ -193,5 +193,5 @@ A website for a book club, made to practice front-end basics and page structure.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E84D6,100:B8322F&height=110&section=footer" width="100%" alt="" />
 
 <p align="center">
-  <sub>© Farah Ben Hamida</sub>
+  <sub>© Farah Ben Hamida . Built with curiosity and passion </sub>
 </p>
